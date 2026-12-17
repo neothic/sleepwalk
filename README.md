@@ -24,15 +24,15 @@
 
 1. **Start a session** from the menu bar.
 2. **Close the lid.** The Mac stays awake.
-3. **Turn on Personal Hotspot** on your iPhone. Sleepwalk keeps the Mac connected to it.
+3. **Turn on Personal Hotspot** on your iPhone. Sleepwalk joins it whenever the Mac has no network.
 
 Useful for AI coding agents on the commute, long builds and test runs, and uploads.
 
 ## Features
 
 - Awake with the lid closed
-- Reconnects to your iPhone’s hotspot
-- Stays on the hotspot instead of other Wi-Fi
+- Auto-joins your iPhone’s hotspot
+- Prefers the hotspot over known Wi-Fi
 - Remote desktop and screen recording with the lid closed
 - Mute, dim and lock on lid close
 - Low Power Mode with the lid closed
@@ -46,7 +46,7 @@ Useful for AI coding agents on the commute, long builds and test runs, and uploa
 
 1. [Download Sleepwalk](https://github.com/neothic/sleepwalk/releases/latest), move it to Applications and open it.
 2. In **Settings → General**, click **Grant**.
-3. In **Settings → Hotspot**, enter the hotspot name and password.
+3. In **Settings → Auto-Join Hotspot**, enter the hotspot name and password.
 
 ### With an AI agent
 
@@ -61,7 +61,7 @@ Install and set up Sleepwalk (https://github.com/neothic/sleepwalk) on this Mac.
 4. Add `/Applications/Sleepwalk.app/Contents/MacOS/Sleepwalk mcp` as an MCP server to your own configuration, for every project.
 5. Ask me one thing: the name of my iPhone's hotspot. Run `/Applications/Sleepwalk.app/Contents/MacOS/Sleepwalk set hotspot <name>`, writing ’ for any apostrophe.
 6. Run `/Applications/Sleepwalk.app/Contents/MacOS/Sleepwalk grant-permission`; macOS asks me for my Mac password.
-7. Run `/Applications/Sleepwalk.app/Contents/MacOS/Sleepwalk status`. When it says "Permission: granted", finish with one line: enter the hotspot password in Sleepwalk's Settings → Hotspot.
+7. Run `/Applications/Sleepwalk.app/Contents/MacOS/Sleepwalk status`. When it says "Permission: granted", finish with one line: enter the hotspot password in Sleepwalk's Settings → Auto-Join Hotspot.
 ```
 
 ## AI connector
