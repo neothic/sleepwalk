@@ -24,15 +24,14 @@
 
 1. **Start a session** from the menu bar.
 2. **Close the lid.** The Mac stays awake.
-3. **Turn on Personal Hotspot** on your iPhone. Sleepwalk joins it whenever the Mac has no network.
+3. **Turn on Personal Hotspot** on your iPhone. Sleepwalk joins it and stays on it.
 
 Useful for AI coding agents on the commute, long builds and test runs, and uploads.
 
 ## Features
 
 - Awake with the lid closed
-- Auto-joins your iPhone’s hotspot
-- Prefers the hotspot over known Wi-Fi
+- Auto-joins your iPhone’s hotspot and stays on it
 - Remote desktop and screen recording with the lid closed
 - Mute, dim and lock on lid close
 - Low Power Mode with the lid closed
