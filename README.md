@@ -45,8 +45,8 @@ Useful for AI coding agents on the commute, long builds and test runs, and uploa
 ### Manual
 
 1. [Download Sleepwalk](https://github.com/neothic/sleepwalk/releases/latest), move it to Applications and open it.
-2. In **Settings → General**, click **Grant**.
-3. In **Settings → Auto-Join Hotspot**, enter the hotspot name and password.
+2. Click the menu-bar icon, then **Grant…**. macOS asks for an administrator password.
+3. In **Settings → Auto-Join Hotspot**, enter your iPhone hotspot’s name and password.
 
 ### With an AI agent
 
